@@ -98,7 +98,6 @@ outputs/      finished deliverables, one folder per task
 prototypes/   the Option B app (Vite, React, TypeScript, Tailwind)
 practice/     the lead-flow lab against fake APIs
 docs/         architecture, assumptions and decisions, per-task requirements, and PLAN.md (the working plan)
-brief/        the assignment brief
 ```
 
 The working plan I followed during the take-home (task order, estimates, definition of done) is in
